@@ -95,3 +95,4 @@ For a React SPA, configure a fallback to `index.html` for routes such as `/admin
 ## Suggested next development milestone
 
 Connect the current UI to Supabase so your archive is shared across devices, admin authentication is secure, and uploaded files are stored in cloud storage with proper permissions.
+# PSVWOOD
